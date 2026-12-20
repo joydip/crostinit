@@ -268,7 +268,7 @@ def read_package_json(app_dir: Path) -> dict | None:
 
 def find_main_binary(app_dir: Path) -> Path | None:
     """Locate the main Antigravity binary inside an unpacked app directory."""
-    for name in ("antigravity", "Antigravity"):
+    for name in ("antigravity", "Antigravity", "antigravity-app"):
         candidate = app_dir / name
         if candidate.is_file():
             return candidate
